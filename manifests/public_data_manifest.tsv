@@ -1,0 +1,7 @@
+item_id	data_name	source_db	accession_or_id	source_url	format	access_level	purpose	download_method	bundled_status	verification
+D001	Pearl millet/Cenchrus americanus PI537069 genome assembly	NCBI Datasets	GCA_020739565.1	https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_020739565.1/	FASTA/GFF3/GTF	public	Reference genome for A-genome probe design	datasets download genome accession GCA_020739565.1	manifest only	NCBI dataset_catalog + checksums
+D002	JUJUNCAO/Cenchrus fungigraminus genome assembly	NGDC Genome Warehouse	GWHBWDX00000000.1	https://ngdc.cncb.ac.cn/gwh	FASTA/GFF3	public	Query genome for elephant grass/JUJUNCAO A/B genome painting	NGDC GWH portal; accession GWHBWDX00000000.1	manifest only	GWH metadata and file checksums
+D003	JUJUNCAO sequencing project	NGDC BioProject/GSA	PRJCA013426	https://ngdc.cncb.ac.cn/bioproject	reads/transcriptomes	public	Optional raw data and expression support	NGDC portal/API as available	manifest only	project metadata
+D004	Synthetic A-genome demo FASTA	local demo	demo	demo/pearl_millet_A_demo.fa	FASTA	local	Unit tests and smoke demo	bundled	included	unit tests
+D005	Synthetic elephant grass demo FASTA	local demo	demo	demo/elephant_grass_demo.fa	FASTA	local	Toy 1A+4A and 2A+3A rearrangement demonstration	bundled	included	unit tests
+D006	Synthetic anchors/TE/ROI	local demo	demo	demo/*.tsv/gff3/csv	TSV/GFF3/CSV	local	Breakpoints, TE density and FISH signal tests	bundled	included	unit tests
